@@ -216,3 +216,29 @@
         text-align: center;
     }
 }
+
+@media screen and (max-width: 540px) {
+    .service-modal__content {
+        padding: 30px 20px;
+    }
+    .service-modal__title {
+        font-size: 28px;
+    }
+    .service-modal__text p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    .service-modal__content {
+        padding: 55px 22px 28px;
+    }
+
+    .service-modal__title {
+        font-size: 32px;
+    }
+
+    .service-modal__text .service-modal__lead {
+        font-size: 19px;
+    }
+}
