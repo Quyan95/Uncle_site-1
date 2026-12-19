@@ -593,12 +593,47 @@ ul {
     max-width: 700px;
     width: 100%;
     border-radius: 30px;
-    padding: 50px;
+    padding: 50px 50px 30px; /* верх/бока */
     position: relative;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; /* ВАЖНО: убираем общий скролл */
     transform: scale(0.9);
     transition: transform 0.3s cubic-bezier(0.34, 1.2, 0.64, 1);
-    max-height: 90vh;
+}
+
+/* Видео-зона — фиксированная, не сжимается */
+.service-modal__media {
+    flex-shrink: 0;
+}
+
+.service-modal__image {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 420px;
+    object-fit: contain;
+    border-radius: 20px;
+    margin-bottom: 24px;
+    background: #000;
+}
+
+/* Текст — скроллится сам по себе */
+.service-modal__scroll {
     overflow-y: auto;
+    flex: 1 1 auto;
+    min-height: 0; /* критично для работы скролла во flex */
+    padding-right: 8px; /* чтобы скроллбар не прилипал к тексту */
+}
+
+/* Небольшое облагороживание скроллбара */
+.service-modal__scroll::-webkit-scrollbar {
+    width: 6px;
+}
+.service-modal__scroll::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 3px;
 }
 
 .service-modal.show .service-modal__content {
@@ -626,7 +661,7 @@ ul {
     height: auto;
     border-radius: 20px;
     margin-bottom: 28px;
-    
+
 }
 
 .service-modal__title {
