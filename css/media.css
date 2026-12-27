@@ -1,9 +1,6 @@
 @media screen and (max-width: 1320px) {
 
     /* about */
-    .about_items img {
-        max-width: 500px;
-    }
 
     /* Услуги */
     .services__flex {
@@ -26,10 +23,6 @@
         margin-bottom: 100px;
     }
 
-    .about_items img {
-        order: -1;
-        margin-bottom: 25px;
-    }
 
     .form-group {
         width: 85%;
@@ -41,12 +34,8 @@
     }
 }
 
-@media screen and (max-width: 730px) {
-    .header__items h1 {
-        font-size: 60px;
-    }
+@media screen and (max-width: 860px) {
 
-    .header__items p,
     .about-text p,
     .services-p,
     .reviews-p,
@@ -58,7 +47,7 @@
 
     .text-h2,
     .experience__items h3 {
-        font-size: 50px;
+        font-size: 42px;
     }
 
     .experiense__flex {
@@ -85,7 +74,7 @@
 
     .contact__items {
         grid-template-columns: repeat(1, 1fr);
-        width: 85%;
+        width: 100%;
         gap: 25px;
     }
 
@@ -94,9 +83,6 @@
         gap: 30px;
     }
 
-    .nav-icon {
-        display: none;
-    }
 
     .nav-list {
         display: none;
@@ -116,7 +102,7 @@
     }
 
     .burger-btn_line {
-        background-color: #2F2E2E;
+        background-color: var(--gold);
         width: 28px;
         height: 3px;
         border-radius: 2px;
@@ -142,12 +128,12 @@
     .modal-nav a {
         display: block;
         padding: 14px 16px;
-        color: #2F2E2E;
+        color: var(--navy);
         font-size: 20px;
         font-weight: 500;
         border-radius: 12px;
         transition: all 0.2s;
-        border-bottom: 1px solid #f0f0f0;
+        border-bottom: 1px solid var(--gold);
     }
 
     .modal-nav li:last-child a {
@@ -155,7 +141,7 @@
     }
 
     .modal-nav a:hover {
-        background: #f0f7ff;
+        background: var(--gold);
         color: var(--btn-color);
         padding-left: 24px;
     }
@@ -173,7 +159,7 @@
     }
 
     .appointment__intro .text-h2 {
-        font-size: 38px;
+        font-size: clamp(26px, 8vw, 34px);
     }
 
     .appointment__description {
@@ -188,9 +174,6 @@
         grid-template-columns: 1fr;
     }
 
-    .header__items h1 {
-        font-size: 50px;
-    }
 
     .header__items p,
     .about-text p,
@@ -204,15 +187,12 @@
 
     .text-h2,
     .experience__items h3 {
-        font-size: 40px;
+        font-size: clamp(29px, 8vw, 36px);
     }
 
-    .about_items img {
-        max-width: 90%;
-    }
 
     .services-h3 {
-        font-size: 30px;
+        font-size: 25px;
     }
     .services__items {
         padding-left: 15px;
@@ -235,11 +215,11 @@
     }
 
     .contact__items-card h3 {
-        font-size: 30px;
+        font-size: 25px;
     }
 
     .contact__items {
-        width: 95%;
+        width: 100%;
     }
 }
 
@@ -267,7 +247,7 @@
     }
 
     .service-modal__title {
-        font-size: 32px;
+        font-size: clamp(23px, 6.5vw, 29px);
     }
 
     .service-modal__text .service-modal__lead {

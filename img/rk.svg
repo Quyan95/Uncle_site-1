@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<title>Рустам Каримов — RK</title>
+<circle cx="60" cy="60" r="60" fill="#081D31"/>
+<circle cx="60" cy="60" r="57" fill="none" stroke="#D4AF70" stroke-width="1.5"/>
+<g fill="#D4AF70">
+<path d="M19 24h29c26 0 29 28 11 34v14l23-21q6-6-4-6v-1h22v1q-6 0-13 6L68 68l24 23q4 4 10 5v1H84L61 73l-2 2v14q0 7 8 7v1H42v-1q8 0 8-7V64q0-6-6-6v-1C65 56 65 26 45 26H34v43q0 7 7 7v1H19v-1q7 0 7-7V32q0-7-7-7z"/>
+<circle cx="48" cy="43" r="7"/>
+<path d="M41 47l4 4q-7 4-9 19 0-20 5-23"/>
+</g></svg>
