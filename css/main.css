@@ -165,6 +165,16 @@ ul {
     cursor: pointer;
 }
 
+.services__items:focus-visible,
+.burger-btn:focus-visible,
+.nav a:focus-visible,
+.modal a:focus-visible,
+.service-modal__close:focus-visible,
+.lightbox__close:focus-visible {
+    outline: 3px solid #1a73e8;
+    outline-offset: 4px;
+}
+
 .services-img {
     width: 400px;
     height: auto;
@@ -655,15 +665,6 @@ ul {
     color: var(--btn-color);
 }
 
-.service-modal__image {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 20px;
-    margin-bottom: 28px;
-
-}
-
 .service-modal__title {
     font-family: 'Cormorant Garamond', serif;
     font-size: 42px;
@@ -712,4 +713,117 @@ ul {
     width: 100%;
     height: 100%;
     object-fit: contain;
+}
+
+/* Форма записи */
+.appointment {
+    padding: 100px 0;
+    background: #fff;
+}
+
+.appointment__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: 64px;
+    align-items: center;
+    padding: 64px;
+    border-radius: 32px;
+    background: var(--bgc-color);
+}
+
+.appointment__eyebrow {
+    margin-bottom: 14px;
+    color: var(--btn-color);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.appointment__intro .text-h2 {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.appointment__description {
+    max-width: 440px;
+    margin-bottom: 24px;
+    color: #555;
+    font-size: 18px;
+    line-height: 1.65;
+}
+
+.appointment__phone {
+    color: var(--btn-color);
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.appointment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.appointment-form__row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.appointment-form__field {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 8px;
+    color: #303633;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.appointment-form__field input,
+.appointment-form__field select,
+.appointment-form__field textarea {
+    width: 100%;
+    min-height: 54px;
+    padding: 14px 16px;
+    border: 1px solid #dce2df;
+    border-radius: 12px;
+    background: #fff;
+    color: #1a1a1a;
+    font: 400 16px/1.45 'Manrope', sans-serif;
+}
+
+.appointment-form__field textarea {
+    min-height: 112px;
+    resize: vertical;
+}
+
+.appointment-form__field input:focus,
+.appointment-form__field select:focus,
+.appointment-form__field textarea:focus {
+    outline: 3px solid rgba(20, 61, 46, 0.18);
+    border-color: var(--btn-color);
+}
+
+.appointment-form__optional {
+    color: #727a76;
+    font-weight: 400;
+}
+
+.appointment-form__note {
+    color: #5c625f;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.appointment-form__submit {
+    min-height: 54px;
+    padding: 14px 22px;
+    border: 0;
+    border-radius: 999px;
+    background: #d7ddda;
+    color: #5e6863;
+    font: 600 16px 'Manrope', sans-serif;
+    cursor: not-allowed;
 }

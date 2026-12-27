@@ -14,6 +14,12 @@
 }
 
 @media screen and (max-width: 960px) {
+    .appointment__inner {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 48px;
+    }
+
     .about_items {
         flex-wrap: wrap;
         justify-content: center;
@@ -156,6 +162,32 @@
 }
 
 @media screen and (max-width: 540px) {
+    .appointment {
+        padding: 60px 0;
+    }
+
+    .appointment__inner {
+        gap: 28px;
+        padding: 28px 20px;
+        border-radius: 22px;
+    }
+
+    .appointment__intro .text-h2 {
+        font-size: 38px;
+    }
+
+    .appointment__description {
+        font-size: 16px;
+    }
+
+    .appointment__phone {
+        font-size: 20px;
+    }
+
+    .appointment-form__row {
+        grid-template-columns: 1fr;
+    }
+
     .header__items h1 {
         font-size: 50px;
     }

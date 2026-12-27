@@ -4,19 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Доктор Каримов Р. Ф. — Эндопротезирование суставов в Москве</title>
+    <title>Доктор Каримов Рустам — эндопротезирование суставов в Москве</title>
     <meta name="description"
         content="Замена коленных и тазобедренных суставов в Москве у кандидата медицинских наук Каримова Р. Ф. Роботические операции MAKO и малоинвазивные методики. Более 20 лет опыта. Запишитесь!">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- <link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet"> -->
     <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@200..800&display=swap"
         rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/media.css">
-    <title>Рустам Фатуллоевич</title>
 </head>
 
 <body>
@@ -62,7 +60,7 @@
             <div class="services__title">
                 <h2 class="text-h2">Моя специализация</h2>
                 <div class="services__flex">
-                    <div class="services__items" data-modal="modal-service-1">
+                    <div class="services__items" data-modal="modal-service-1" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="modal-service-1">
                         <img class="services-img" src="img/Карточка2.png" alt="services-1">
                         <h3 class="services-h3">Замена<br>Коленного Сустава</h3>
                         <p class="services-p">Современные методы и технологии для восстановления подвижности суставов.
@@ -72,7 +70,7 @@
                             Подробнее →
                         </p>
                     </div>
-                    <div class="services__items" data-modal="modal-service-2">
+                    <div class="services__items" data-modal="modal-service-2" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="modal-service-2">
                         <img class="services-img" src="img/Карточка1.png" alt="services-2">
                         <h3 class="services-h3">Замена<br>Тазобедренного Сустава</h3>
                         <p class="services-p">Лечение травм и восстановление спортсменов после операций.</p>
@@ -81,7 +79,7 @@
                             Подробнее →
                         </p>
                     </div>
-                    <div class="services__items" data-modal="modal-service-3">
+                    <div class="services__items" data-modal="modal-service-3" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="modal-service-3">
                         <img class="services-img" src="img/Карточка3.png" alt="services-3">
                         <h3 class="services-h3">Роботическая Замена<br>Крупных суставов</h3>
                         <p class="services-p">Комплексная помощь при травмах для быстрого восстановления.</p>
@@ -173,6 +171,53 @@
             </div>
     </section>
 
+    <!-- Запись на прием -->
+    <section id="appointment" class="appointment" aria-labelledby="appointment-title">
+        <div class="container">
+            <div class="appointment__inner">
+                <div class="appointment__intro">
+                    <p class="appointment__eyebrow">Первый шаг к консультации</p>
+                    <h2 class="text-h2" id="appointment-title">Запись на прием</h2>
+                    <p class="appointment__description">Оставьте контактные данные — форма пока готовится к подключению. Для записи сейчас позвоните по телефону.</p>
+                    <a class="appointment__phone" href="tel:+79269848170">+7 926 984-81-70</a>
+                </div>
+
+                <form class="appointment-form" aria-describedby="appointment-note">
+                    <div class="appointment-form__row">
+                        <label class="appointment-form__field">
+                            <span>Ваше имя</span>
+                            <input type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться">
+                        </label>
+                        <label class="appointment-form__field">
+                            <span>Номер телефона</span>
+                            <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required>
+                        </label>
+                    </div>
+
+                    <label class="appointment-form__field">
+                        <span>Тема обращения</span>
+                        <select name="topic">
+                            <option value="" selected>Выберите тему</option>
+                            <option>Консультация</option>
+                            <option>Коленный сустав</option>
+                            <option>Тазобедренный сустав</option>
+                            <option>Роботическая операция</option>
+                            <option>Другой вопрос</option>
+                        </select>
+                    </label>
+
+                    <label class="appointment-form__field">
+                        <span>Комментарий <span class="appointment-form__optional">необязательно</span></span>
+                        <textarea name="message" rows="4" maxlength="500" placeholder="Коротко напишите, когда вам удобно связаться"></textarea>
+                    </label>
+
+                    <p class="appointment-form__note" id="appointment-note">Форма пока не отправляет данные. Не указывайте здесь подробные сведения о здоровье.</p>
+                    <button class="appointment-form__submit" type="button" disabled>Отправка заявок скоро появится</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
     <!-- Контакты -->
     <section id="contact" class="contact">
         <div class="container">
@@ -186,8 +231,8 @@
                     <div class="contact__items-card">
                         <h3>Мессенджеры</h3>
                         <div class="contact__messengers">
-                            <a href="https://max.ru/u/" target="_blank" rel="noopener"><img src="img/MAX.svg"
-                                    alt="max"></a>
+                            <!-- <a href="https://max.ru/u/" target="_blank" rel="noopener"><img src="img/MAX.svg"
+                                    alt="max"></a> -->
                             <a href="https://wa.me/79269848170" target="_blank" rel="noopener"><img
                                     src="img/whatsapp-svgrepo-com.svg" alt="WhatsApp"></a>
                             <a href="tg://user?id=6263012009" target="_blank" rel="noopener"><img
@@ -244,8 +289,7 @@
                     <div class="burger-btn_line"></div>
                 </button>
             </div>
-            <a class="btn" href="https://fnkc-fmba.ru/employees/14351-karimov_rustam_fattuloevich/"
-                target="_blank">Записаться</a>
+            <a class="btn" href="#appointment">Записаться</a>
         </div>
     </nav>
 
@@ -273,12 +317,6 @@
     <div class="service-modal" id="modal-service-1">
         <div class="service-modal__content">
             <span class="service-modal__close">&times;</span>
-
-            <!-- <div class="service-modal__media">
-                <video class="service-modal__image" controls playsinline preload="metadata">
-                    <source src="video/hip-story.mp4" type="video/mp4">
-                </video>
-            </div> -->
 
             <div class="service-modal__scroll">
                 <img class="service-modal__image" src="img/knee-story.png" alt="Прогулка с близкими" loading="lazy">
